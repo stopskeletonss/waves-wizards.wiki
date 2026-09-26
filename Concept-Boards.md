@@ -1,15 +1,3 @@
-# Table of Contents
-
-1. [Weapon Upgrade System](#weapon-upgrade-system)
-2. [Controls](#controls)
-3. [UI](#ui)
-4. [Waves](#waves)
-5. [Team Maneuvers](#team-maneuvers)
-6. [Enemies](#enemies)
-7. [Cutscenes](#cutscenes)
-
-
-
 # Weapon Upgrade System
 <img width="800" alt="Weapon Upgrade System" src="https://github.com/user-attachments/assets/23d36107-aa6c-45aa-b666-d44f738b5667" />
 
